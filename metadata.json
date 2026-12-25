@@ -1,0 +1,6 @@
+{
+  "name": "Forever in Bloom — Virtual Bouquet Designer",
+  "description": "Design and customize your own handmade photo bouquet with your personal photographs, wrapping papers, ribbons, gypsophila, stickers, and real-time pricing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

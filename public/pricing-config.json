@@ -1,0 +1,160 @@
+{
+  "_ownerInstructions": "Edit this file or use the private owner settings panel (?owner=1) to update Forever in Bloom prices, bouquet sizes, wrapping prices, bow prices, gypsophila rates, and internal material costs.",
+  "businessName": "Forever in Bloom",
+  "currencySymbol": "₹",
+  "instagramHandle": "",
+  "whatsappNumber": "",
+  "bouquetSizes": [
+    {
+      "id": "petite",
+      "name": "Petite Memory Bouquet",
+      "tagline": "Sweet & intimate cluster ideal for 3–5 favourite moments",
+      "recommendedRange": "3–5 photos",
+      "minPhotos": 1,
+      "maxPhotos": 9,
+      "basePrice": null,
+      "productionCosts": {
+        "roseCount": 3,
+        "ribbonPerRoseMeters": 1.2,
+        "ribbonCostPerMeter": 5,
+        "greenStemsCost": 0,
+        "glueCost": 0,
+        "tapeOtherCost": 0,
+        "baseWrappingCost": 0,
+        "labourContribution": 0,
+        "wastagePercent": 5
+      }
+    },
+    {
+      "id": "classic",
+      "name": "Classic 9-Photo Bouquet",
+      "tagline": "Our signature 6–9 photo arrangement inspired by our handmade bestseller",
+      "recommendedRange": "6–9 photos",
+      "minPhotos": 1,
+      "maxPhotos": 9,
+      "basePrice": null,
+      "productionCosts": {
+        "roseCount": 5,
+        "ribbonPerRoseMeters": 1.2,
+        "ribbonCostPerMeter": 5,
+        "greenStemsCost": 0,
+        "glueCost": 0,
+        "tapeOtherCost": 0,
+        "baseWrappingCost": 0,
+        "labourContribution": 0,
+        "wastagePercent": 5
+      }
+    },
+    {
+      "id": "signature",
+      "name": "Signature Keepsake Bouquet",
+      "tagline": "A lush, generous floral wrap holding 10–12 treasured memories",
+      "recommendedRange": "10–12 photos",
+      "minPhotos": 1,
+      "maxPhotos": 15,
+      "basePrice": null,
+      "productionCosts": {
+        "roseCount": 7,
+        "ribbonPerRoseMeters": 1.2,
+        "ribbonCostPerMeter": 5,
+        "greenStemsCost": 0,
+        "glueCost": 0,
+        "tapeOtherCost": 0,
+        "baseWrappingCost": 0,
+        "labourContribution": 0,
+        "wastagePercent": 5
+      }
+    },
+    {
+      "id": "grand",
+      "name": "Grand Celebration Bouquet",
+      "tagline": "Statement handmade bouquet showcasing up to 18 memories",
+      "recommendedRange": "13–18 photos",
+      "minPhotos": 1,
+      "maxPhotos": 18,
+      "basePrice": null,
+      "productionCosts": {
+        "roseCount": 9,
+        "ribbonPerRoseMeters": 1.2,
+        "ribbonCostPerMeter": 5,
+        "greenStemsCost": 0,
+        "glueCost": 0,
+        "tapeOtherCost": 0,
+        "baseWrappingCost": 0,
+        "labourContribution": 0,
+        "wastagePercent": 5
+      }
+    }
+  ],
+  "pricing": {
+    "wrappingPaper": 20,
+    "basicWrapping": 20,
+    "lightBlueCottonWrapping": 25,
+    "wrappingMaterialSurcharges": {
+      "standard-paper": 0,
+      "korean-plastic": 5,
+      "soft-fabric": 5
+    },
+    "decorativeTopBow": 10,
+    "ribbonBow": 10,
+    "handleBowSmall": 10,
+    "handleBowLarge": 15,
+    "gypsophilaBunchCost": 50,
+    "gypsophilaOneColorSmall": 40,
+    "gypsophilaExtraColorSmall": 20,
+    "gypsophilaFullerExtraPerColor": 20,
+    "gypsophilaSmallAllocationFraction": 0.4,
+    "gypsophilaFullerAllocationFraction": 0.65,
+    "gypsophila": 40,
+    "stickerSheet": 40,
+    "stickersPerSheet": 8,
+    "stickerWoodStickPrice": 10,
+    "ownerCosts": {
+      "photoSheetCost": 30,
+      "laminationCostPerPhoto": 10,
+      "photoStickCost": 7,
+      "wrappingSheetCost": 15,
+      "stickerSheetCost": 30,
+      "stickerStickCost": 8
+    },
+    "photoPrintSetPrice": 40,
+    "photoPrintSetSize": 9,
+    "photoLaminationAndStickPerPhoto": 20,
+    "laminationPerPhoto": 0,
+    "individualSticker": 0,
+    "wrappingPrices": {
+      "pastel-pink": 20,
+      "light-pink": 20,
+      "warm-cream": 20,
+      "pure-white": 20,
+      "pastel-blue": 20,
+      "light-blue": 25,
+      "soft-lavender": 20,
+      "soft-peach": 20,
+      "dark-pink": 20,
+      "hot-pink": 20,
+      "burgundy": 20,
+      "wine-red": 20,
+      "navy-blue": 20,
+      "dark-purple": 20,
+      "classic-black": 20,
+      "deep-maroon": 20,
+      "black-gold-border": null,
+      "white-gold-border": 25,
+      "dark-pink-patterned": null,
+      "navy-gold-detail": null,
+      "deep-purple-floral": null,
+      "cream-delicate-floral": null,
+      "light-blue-patterned": null,
+      "luxury-minimalist": null
+    },
+    "customCutoutSticker": {
+      "printingCost": null,
+      "stickMaterialCost": null,
+      "handlingCharge": null,
+      "sellingPricePerSticker": null,
+      "discountMinQty": null,
+      "discountPercent": null
+    }
+  }
+}

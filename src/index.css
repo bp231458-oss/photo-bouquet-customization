@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, Cambria, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Premium Colourful Palette: Forest Green, Royal Blue, Rich Purple, Sky Blue, Light Green & Warm Cream */
+  --color-cream: #FBF9F4;
+  --color-cream-deep: #F1ECE1;
+  --color-forest: #14532D;
+  --color-forest-mid: #166534;
+  --color-leaf-light: #DCFCE7;
+  --color-royal-blue: #1E3A8A;
+  --color-royal-blue-mid: #1D4ED8;
+  --color-sky-soft: #E0F2FE;
+  --color-sky-accent: #0284C7;
+  --color-rich-purple: #5B21B6;
+  --color-lavender-soft: #EDE9FE;
+  --color-amber-cta: #D97706;
+  --color-amber-cta-dark: #B45309;
+  --color-ink: #0F172A;
+  --color-ink-muted: #475569;
+  --color-border-soft: #D6D3C4;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-serif);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Balanced live bouquet stage combining sky blue, light green & warm cream */
+.bouquet-stage-surface {
+  background:
+    radial-gradient(circle at 18% 18%, rgba(224, 242, 254, 0.85) 0%, transparent 52%),
+    radial-gradient(circle at 84% 82%, rgba(220, 252, 231, 0.82) 0%, transparent 52%),
+    radial-gradient(circle at 82% 18%, rgba(237, 233, 254, 0.65) 0%, transparent 45%),
+    #FFFFFF;
+}
+
+/* Strong deep forest green & royal blue welcome surface */
+.hero-bold-surface {
+  background:
+    radial-gradient(circle at 88% 20%, rgba(2, 132, 199, 0.3) 0%, transparent 42%),
+    radial-gradient(circle at 14% 84%, rgba(22, 101, 52, 0.55) 0%, transparent 48%),
+    linear-gradient(135deg, #0F2E22 0%, #14532D 45%, #1E3A8A 100%);
+}
+
+/* Calm celebratory reveal surface */
+.reveal-bold-surface {
+  background:
+    radial-gradient(circle at 10% 14%, rgba(224, 242, 254, 0.65) 0%, transparent 38%),
+    radial-gradient(circle at 88% 16%, rgba(220, 252, 231, 0.65) 0%, transparent 38%),
+    radial-gradient(circle at 50% 96%, rgba(237, 233, 254, 0.55) 0%, transparent 42%),
+    #FBF9F4;
+}
+
+/* Automatic glossy lamination sheen on polaroids */
+.lamination-sheen {
+  background: linear-gradient(
+    125deg,
+    rgba(255, 255, 255, 0) 20%,
+    rgba(255, 255, 255, 0.42) 42%,
+    rgba(255, 255, 255, 0.14) 50%,
+    rgba(255, 255, 255, 0) 68%
+  );
+}
+
+.game-card-shadow {
+  box-shadow: 0 4px 0 rgba(15, 23, 42, 0.07);
+}
+
+.game-btn-shadow {
+  box-shadow: 0 4px 0 rgba(15, 23, 42, 0.22);
+}
+
+.game-btn-shadow:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 rgba(15, 23, 42, 0.22);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
